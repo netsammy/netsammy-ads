@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netsammy House Ads — Live Preview</title>
+<link rel="stylesheet" href="house-ads.css">
+<style>
+  body{font-family:-apple-system,system-ui,'Segoe UI',sans-serif;max-width:560px;margin:24px auto;padding:0 16px;
+    background:#f5f2ff;color:#2a1e4a;}
+  h1{font-size:22px;} h2{font-size:15px;margin-top:26px;color:#5a3cdc;}
+  .controls button{margin:4px 6px 4px 0;padding:9px 16px;border-radius:20px;border:1px solid #c9bff0;
+    background:#fff;color:#5a3cdc;font-weight:600;cursor:pointer;}
+  .panel{background:#fff;border:1px solid #e5ddff;border-radius:16px;padding:14px;margin-top:8px;}
+  .note{font-size:12px;color:#8878aa;}
+  select{padding:6px 10px;border-radius:8px;border:1px solid #c9bff0;}
+</style>
+</head>
+<body>
+  <h1>Netsammy House Ads — Live Preview</h1>
+  <p class="note">Loads the real <code>campaigns.json</code> and renders every ad format. Use this to test before shipping.</p>
+
+  <label>Simulate platform:
+    <select id="platform" onchange="reinit()">
+      <option value="android">android</option>
+      <option value="windows">windows</option>
+      <option value="web">web</option>
+    </select>
+  </label>
+  &nbsp;cluster:
+  <select id="cluster" onchange="reinit()">
+    <option value="arcade">arcade</option>
+    <option value="racing">racing</option>
+    <option value="health">health</option>
+    <option value="utility">utility</option>
+    <option value="">(none)</option>
+  </select>
+
+  <h2>"More Games" panel</h2>
+  <div id="more-games" class="panel"></div>
+
+  <h2>Banner</h2>
+  <div id="banner" class="panel"></div>
+
+  <h2>Affiliate card</h2>
+  <div id="aff" class="panel"><span class="note">Sample affiliate is disabled in the feed by default — enable it in campaigns.json to preview.</span></div>
+
+  <h2>Overlays</h2>
+  <div class="controls">
+    <button onclick="HouseAds.showInterstitial()||alert('No eligible interstitial (frequency-capped or none).')">Show interstitial</button>
+    <button onclick="HouseAds.showVideo()||alert('No video ready (needs a hosted MP4 in the feed).')">Show video</button>
+  </div>
+
+  <script src="house-ads.js"></script>
+  <script>
+    async function reinit(){
+      var platform = document.getElementById('platform').value;
+      var cl = document.getElementById('cluster').value;
+      await HouseAds.init({ platform: platform, clusters: cl ? [cl] : [], selfId: null });
+      HouseAds.renderMoreGames(document.getElementById('more-games'));
+      HouseAds.renderBanner(document.getElementById('banner'));
+      var aff = document.getElementById('aff'); aff.innerHTML='';
+      HouseAds.renderAffiliate(aff);
+      if(!aff.children.length) aff.innerHTML='<span class="note">Sample affiliate is disabled in the feed by default — enable it in campaigns.json to preview.</span>';
+    }
+    reinit();
+  </script>
+</body>
+</html>

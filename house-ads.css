@@ -1,0 +1,39 @@
+/* Netsammy House Ads — default styles (override freely per app) */
+.nsads-card{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;
+  background:rgba(120,90,255,.08);border:1px solid rgba(150,120,255,.22);cursor:pointer;
+  font-family:-apple-system,system-ui,'Segoe UI',sans-serif;transition:transform .1s;}
+.nsads-card:active{transform:scale(.98);}
+.nsads-icon{width:56px;height:56px;border-radius:14px;flex:none;object-fit:cover;background:#241640;}
+.nsads-meta{flex:1;min-width:0;}
+.nsads-title{font-weight:600;font-size:15px;color:#1a1330;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.nsads-sub{font-size:12.5px;color:#6a5a90;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.nsads-label{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#a08bd0;margin-bottom:2px;}
+.nsads-disclosure{font-size:10.5px;color:#8878aa;margin-top:4px;}
+.nsads-cta{flex:none;border:0;border-radius:20px;padding:8px 16px;font-weight:600;font-size:13px;cursor:pointer;
+  color:#fff;background:linear-gradient(90deg,#7a3cdc,#c83cb4);}
+.nsads-cta:active{transform:scale(.96);}
+
+/* More Games panel */
+.nsads-more{font-family:-apple-system,system-ui,'Segoe UI',sans-serif;}
+.nsads-more-title{font-weight:700;font-size:16px;margin:4px 2px 10px;color:#2a1e4a;}
+.nsads-grid{display:grid;grid-template-columns:1fr;gap:8px;}
+@media(min-width:520px){.nsads-grid{grid-template-columns:1fr 1fr;}}
+
+/* Banner */
+.nsads-banner .nsads-card{border-radius:10px;padding:8px 10px;}
+.nsads-banner .nsads-icon{width:40px;height:40px;}
+
+/* Overlay (interstitial / video) */
+.nsads-overlay{position:fixed;inset:0;background:rgba(5,3,14,.82);display:flex;align-items:center;justify-content:center;
+  z-index:99999;padding:20px;backdrop-filter:blur(4px);}
+.nsads-box{position:relative;max-width:420px;width:100%;background:#100a24;border:1px solid rgba(150,120,255,.3);
+  border-radius:20px;padding:22px;}
+.nsads-close{position:absolute;top:8px;right:12px;background:none;border:0;color:#c9bff0;font-size:26px;cursor:pointer;line-height:1;}
+.nsads-inter .nsads-card{background:transparent;border:0;flex-direction:column;text-align:center;gap:14px;}
+.nsads-inter .nsads-icon{width:96px;height:96px;}
+.nsads-inter .nsads-title{font-size:20px;color:#f0ecff;white-space:normal;}
+.nsads-inter .nsads-sub{font-size:14px;white-space:normal;}
+.nsads-inter .nsads-cta{padding:12px 30px;font-size:15px;}
+.nsads-video video{width:100%;border-radius:12px;background:#000;}
+.nsads-video-cta{display:block;width:100%;margin-top:12px;padding:12px;}
+.nsads-aff{background:rgba(255,255,255,.04);}
