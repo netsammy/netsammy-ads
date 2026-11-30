@@ -1,17 +1,43 @@
 {
   "version": 1,
-  "updated": "2026-07-28",
+  "updated": "2026-12-01",
   "config": {
     "defaultFrequencyHours": 6,
     "maxInterstitialsPerSession": 2,
-    "moreGamesCount": 6
+    "moreGamesCount": 6,
+    "guidesEnabled": true
   },
   "clusters": {
-    "arcade": ["com.neon.bubbleshooter", "com.nebulacascade.match3", "com.abdussami.ghostloop", "com.netsammy.alienbasedefense"],
-    "action": ["com.desistreetfighter.game", "com.netsammy.alienbasedefense"],
-    "racing": ["com.need4speedlahore.game", "com.need4speedkarachi.game", "com.desistreetfighter.game"],
-    "health": ["com.caloritrack.app", "com.abdussami.habbittrackerapp", "com.netsammy.waterintake", "com.netsammy.prayertimesapp"],
-    "utility": ["com.netsammy.worldtimelive", "com.netsammy.TrendVue"]
+    "arcade": [
+      "com.neon.bubbleshooter",
+      "com.nebulacascade.match3",
+      "com.abdussami.ghostloop",
+      "com.netsammy.alienbasedefense"
+    ],
+    "action": [
+      "com.desistreetfighter.game",
+      "com.netsammy.alienbasedefense"
+    ],
+    "racing": [
+      "com.need4speedlahore.game",
+      "com.need4speedkarachi.game",
+      "com.desistreetfighter.game"
+    ],
+    "health": [
+      "com.caloritrack.app",
+      "com.abdussami.habbittrackerapp",
+      "com.netsammy.waterintake",
+      "com.netsammy.prayertimesapp"
+    ],
+    "utility": [
+      "com.netsammy.worldtimelive",
+      "com.netsammy.TrendVue"
+    ],
+    "productivity": [
+      "com.netsammy.whatsappscheduler",
+      "com.netsammy.smsscheduler",
+      "com.netsammy.emailscheduler"
+    ]
   },
   "campaigns": [
     {
@@ -22,7 +48,9 @@
       "subtitle": "Hunt real players' ghosts in the neon Rift",
       "icon": "https://netsammy.github.io/netsammy-ads/assets/icons/ghostloop.png",
       "cta": "Play free",
-      "clusters": ["arcade"],
+      "clusters": [
+        "arcade"
+      ],
       "id_android": "com.abdussami.ghostloop",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.abdussami.ghostloop"
@@ -36,7 +64,9 @@
       "subtitle": "Classic bubble-pop with a neon glow",
       "icon": "https://play-lh.googleusercontent.com/D0KyNiSCSo2TndOOJ5msyL8e2937Qf9AAZzByVLeVOOIcQg0pHAJ7EKz3Gq_mVgSDprpkCaojjYESvgBE5LnDsU=s128-rw",
       "cta": "Play free",
-      "clusters": ["arcade"],
+      "clusters": [
+        "arcade"
+      ],
       "id_android": "com.neon.bubbleshooter",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.neon.bubbleshooter",
@@ -51,7 +81,9 @@
       "subtitle": "Chain cosmic gems in this match-3 puzzler",
       "icon": "https://play-lh.googleusercontent.com/u64MsCb0ZjezV1-tJ0twIwi1pJzd-Vj-V9OOXxWaMyQRjfgjiyctEaFNx3ZZx4YPADEpl9gi7XQdZ9JhPvzD=s128-rw",
       "cta": "Play free",
-      "clusters": ["arcade"],
+      "clusters": [
+        "arcade"
+      ],
       "id_android": "com.nebulacascade.match3",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.nebulacascade.match3"
@@ -65,7 +97,10 @@
       "subtitle": "Survive alien waves in a 3D shooter",
       "icon": "https://play-lh.googleusercontent.com/xHpvxuy58wj1kL9EyyKhWryKaj_d3guw3r4jqnvUPmZosodFH9YLFJDkDgBQoutJ6prq3Y9vBzdsdSokuO2i0g=s128-rw",
       "cta": "Play free",
-      "clusters": ["action", "arcade"],
+      "clusters": [
+        "action",
+        "arcade"
+      ],
       "id_android": "com.netsammy.alienbasedefense",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.netsammy.alienbasedefense",
@@ -80,7 +115,10 @@
       "subtitle": "Street brawling, desi style",
       "icon": "https://play-lh.googleusercontent.com/XuPIxSg6cqyaN20SK7C69I6ftj8SAg4TVo7VrFgGbAeeXbusFEg3QqhSohKDmgRZQR9D75HgVu7ZOonA-NjN_CM=s128-rw",
       "cta": "Play free",
-      "clusters": ["action", "racing"],
+      "clusters": [
+        "action",
+        "racing"
+      ],
       "id_android": "com.desistreetfighter.game",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.desistreetfighter.game",
@@ -95,7 +133,9 @@
       "subtitle": "Race the streets of Lahore",
       "icon": "https://play-lh.googleusercontent.com/8ZRCJZMYtl1nJo7uJOGR5pxik_JM-GdsWYQc04ymsNQwRQWEu8ntjFxaJ08Mf1g2iR_pCZ-mCdv72kCDibwK=s128-rw",
       "cta": "Play free",
-      "clusters": ["racing"],
+      "clusters": [
+        "racing"
+      ],
       "id_android": "com.need4speedlahore.game",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.need4speedlahore.game",
@@ -110,7 +150,9 @@
       "subtitle": "Outrun the police through Karachi",
       "icon": "https://play-lh.googleusercontent.com/fk0QMqI1Xc0IAxPdVy0ItQjM32pY4UHdThWm_v_mkHgziMSFGE6NKdxWgZHIX0TEMTctGKc1QizfTfd2zGYj=s128-rw",
       "cta": "Play free",
-      "clusters": ["racing"],
+      "clusters": [
+        "racing"
+      ],
       "id_android": "com.need4speedkarachi.game",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.need4speedkarachi.game",
@@ -125,7 +167,9 @@
       "subtitle": "Estimate meal calories from a photo",
       "icon": "https://play-lh.googleusercontent.com/Qq_DL66xi7NELSNnOZQHkZxkTrdtnB86-Nn6ZAyL6UbNTt29-KCvawquzAfLc2uInDYhcrwPkekOicTZZeqJzA=s128-rw",
       "cta": "Get it free",
-      "clusters": ["health"],
+      "clusters": [
+        "health"
+      ],
       "id_android": "com.caloritrack.app",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.caloritrack.app"
@@ -139,7 +183,9 @@
       "subtitle": "Build habits, keep streaks alive",
       "icon": "https://play-lh.googleusercontent.com/FULntohsCcFOL3z1zpo3OGh22pzSgveYRHEao1apHIKW9cSb5I98BsuvF1Zju19p6ImEQaqlV7fvaNO_b7_J0w=s128-rw",
       "cta": "Get it free",
-      "clusters": ["health"],
+      "clusters": [
+        "health"
+      ],
       "id_android": "com.abdussami.habbittrackerapp",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.abdussami.habbittrackerapp"
@@ -153,7 +199,9 @@
       "subtitle": "Stay hydrated, track your water",
       "icon": "https://play-lh.googleusercontent.com/B3Y_IAqHPUUIE9Gcfj-bgWbu-KiiIXDZFsgf6TIiwYjpz7t7a9sZAESrb9A6x28w3Qk=s128-rw",
       "cta": "Get it free",
-      "clusters": ["health"],
+      "clusters": [
+        "health"
+      ],
       "id_android": "com.netsammy.waterintake",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.netsammy.waterintake",
@@ -168,7 +216,10 @@
       "subtitle": "Accurate daily prayer times",
       "icon": "https://play-lh.googleusercontent.com/4CXG0nogKAfJiOx90V8FiofgPlOgaLnTwUepp3VDY9Vjmh1HZLOJNHlG8xL35W35ovgoiKoIUNpIPYtIZUbSZA=s128-rw",
       "cta": "Get it free",
-      "clusters": ["health", "utility"],
+      "clusters": [
+        "health",
+        "utility"
+      ],
       "id_android": "com.netsammy.prayertimesapp",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.netsammy.prayertimesapp"
@@ -182,7 +233,9 @@
       "subtitle": "Live time across the globe",
       "icon": "https://play-lh.googleusercontent.com/spZbc0-MiGnLpnvE1PE8vRCOU7Vd1ZVWnbrIPTyBOWCex9O6qRBPJBBwalqQFb3eK2YjuQQ69WCbJWAH3knoUw=s128-rw",
       "cta": "Get it free",
-      "clusters": ["utility"],
+      "clusters": [
+        "utility"
+      ],
       "id_android": "com.netsammy.worldtimelive",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.netsammy.worldtimelive",
@@ -197,7 +250,9 @@
       "subtitle": "Trending videos and clips",
       "icon": "https://play-lh.googleusercontent.com/b8-RQbZigkTndu_Rfy2BzRdZx6dFdIlkRrjxuiF82JCH7B-k3_2UlRQEtSz2iEKd9yDmNY7xmd4x-3d6qRZtPw=s128-rw",
       "cta": "Get it free",
-      "clusters": ["utility"],
+      "clusters": [
+        "utility"
+      ],
       "id_android": "com.netsammy.TrendVue",
       "links": {
         "android": "https://play.google.com/store/apps/details?id=com.netsammy.TrendVue"
@@ -226,8 +281,71 @@
       "subtitle": "Replace with a real affiliate offer",
       "url": "https://example.com/aff?tag=netsammy-REPLACE",
       "disclosure": "This is an affiliate link. We may earn a commission at no cost to you.",
-      "platforms": ["windows"],
+      "platforms": [
+        "windows"
+      ],
       "enabled": false
+    },
+    {
+      "id": "g-laptop-height",
+      "type": "guide",
+      "enabled": true,
+      "priority": 5,
+      "clusters": [
+        "productivity"
+      ],
+      "icon_emoji": "💻",
+      "category": "Desk setup",
+      "title": "Raise your laptop to eye level",
+      "subtitle": "A simple desk setup with a stand, keyboard and mouse.",
+      "cta": "Read the guide",
+      "url": "https://abdusglobal.com/guides/laptop-screen-height-desk-setup/"
+    },
+    {
+      "id": "g-budget-amazon",
+      "type": "guide",
+      "enabled": true,
+      "priority": 5,
+      "clusters": [
+        "productivity",
+        "utility"
+      ],
+      "icon_emoji": "🎁",
+      "category": "Gift ideas",
+      "title": "Budget Amazon gift picks 2026",
+      "subtitle": "Small, useful gifts for the desk, coffee and home workouts.",
+      "cta": "Read the guide",
+      "url": "https://abdusglobal.com/guides/budget-amazon-gift-picks-2026/"
+    },
+    {
+      "id": "g-desk-gifts",
+      "type": "guide",
+      "enabled": true,
+      "priority": 4,
+      "clusters": [
+        "productivity"
+      ],
+      "icon_emoji": "🖥️",
+      "category": "Desk setup",
+      "title": "Desk setup gifts under $50",
+      "subtitle": "Stands, hubs and lights that make a desk easier to work at.",
+      "cta": "Read the guide",
+      "url": "https://abdusglobal.com/guides/desk-setup-gifts-under-50/"
+    },
+    {
+      "id": "g-home-gym",
+      "type": "guide",
+      "enabled": true,
+      "priority": 4,
+      "clusters": [
+        "health"
+      ],
+      "icon_emoji": "🏋️",
+      "category": "Fitness",
+      "title": "Small home gym on a budget",
+      "subtitle": "Bands, a pull-up bar and a mat for a small space.",
+      "cta": "Read the guide",
+      "url": "https://abdusglobal.com/guides/small-home-gym-on-a-budget/"
     }
   ]
 }
